@@ -13,6 +13,10 @@ dependencies = [
 
 [tool.uv]
 package = false
+# Pelican 4.12.0 still declares pygments<2.20.0; override to clear CVE-2026-4539.
+override-dependencies = [
+    "pygments>=2.20.0",
+]
 
 [tool.black]
 line-length = 100
